@@ -1,17 +1,17 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "items": [
     {
       "rawCategory": "Iné",
-      "name": "Streda .2026 Štvrtok 10.12.2026 Piatok 11.12.2026 Pondelok 14.12.2026 Utorok 15.12.2026 Streda 16.12.2026 Štvrtok 17.12.2026",
-      "price": 9.12
+      "name": "Štvrtok .2026 Piatok 11.12.2026 Pondelok 14.12.2026 Utorok 15.12.2026 Streda 16.12.2026 Štvrtok 17.12.2026 Piatok 18.12.2026",
+      "price": 10.12
     },
     {
       "rawCategory": "Iné",
       "name": "Jedálny lístok (.2026)",
-      "price": 9.12
+      "price": 10.12
     }
   ],
-  "source": "https://jedalen.tuke.sk/jedalny-listok/jedalen-nemcovej-1/2026-12-09",
-  "fetchedAt": "2026-12-09T20:10:03.149Z"
+  "source": "https://jedalen.tuke.sk/jedalny-listok/jedalen-nemcovej-1/2026-12-10",
+  "fetchedAt": "2026-12-10T22:06:42.488Z"
 }
