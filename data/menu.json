@@ -1,17 +1,22 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "items": [
     {
       "rawCategory": "Iné",
-      "name": "Pondelok .2026 Utorok 22.12.2026 Streda 23.12.2026 Štvrtok 24.12.2026 Piatok 25.12.2026 Pondelok 28.12.2026 Utorok 29.12.2026",
-      "price": 21.12
+      "name": "Utorok .2026 Streda 23.12.2026 Štvrtok 24.12.2026 Piatok 25.12.2026 Pondelok 28.12.2026 Utorok 29.12.2026 Streda 30.12.2026",
+      "price": 22.12
     },
     {
       "rawCategory": "Iné",
       "name": "Jedálny lístok (.2026)",
-      "price": 21.12
+      "price": 22.12
+    },
+    {
+      "rawCategory": "Iné",
+      "name": "Vážení zamestnanci a študenti TUKE oznamujeme Vám, že dňa .2026 bude prevádzka z dôvodu plánovanej sanitácie zatvorená. Kolektív ŠJ https://sdaj.tuke.sk/2026/12/17/oznam-o-otvoreni-prevadzok-pocas-vianocnych-sviatkov-2026/",
+      "price": 22.12
     }
   ],
-  "source": "https://jedalen.tuke.sk/jedalny-listok/jedalen-nemcovej-1/2026-12-21",
-  "fetchedAt": "2026-12-21T14:31:10.447Z"
+  "source": "https://jedalen.tuke.sk/jedalny-listok/jedalen-nemcovej-1/2026-12-22",
+  "fetchedAt": "2026-12-22T13:39:28.440Z"
 }
