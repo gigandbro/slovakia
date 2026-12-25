@@ -1,17 +1,17 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "items": [
     {
       "rawCategory": "Iné",
-      "name": "Štvrtok .2026 Piatok 25.12.2026 Pondelok 28.12.2026 Utorok 29.12.2026 Streda 30.12.2026 Štvrtok 31.12.2026 Piatok 01.01.2027",
-      "price": 24.12
+      "name": "Piatok .2026 Pondelok 28.12.2026 Utorok 29.12.2026 Streda 30.12.2026 Štvrtok 31.12.2026 Piatok 01.01.2027 Pondelok 04.01.2027",
+      "price": 25.12
     },
     {
       "rawCategory": "Iné",
       "name": "Jedálny lístok (.2026)",
-      "price": 24.12
+      "price": 25.12
     }
   ],
-  "source": "https://jedalen.tuke.sk/jedalny-listok/jedalen-nemcovej-1/2026-12-24",
-  "fetchedAt": "2026-12-24T13:27:00.311Z"
+  "source": "https://jedalen.tuke.sk/jedalny-listok/jedalen-nemcovej-1/2026-12-25",
+  "fetchedAt": "2026-12-25T13:15:51.356Z"
 }
